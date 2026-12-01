@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+    <style>
+    .coxa {
+        width: 100%;
+        display: block;
+    }
+    * {
+          margin: 0;
+          padding: 0;
+          border: 0,
+    }
+    </style>
+</head>
+
+<body>
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <img class="coxa" src="./coxa.gif" />
+    <audio id="hino" loop>
+        <source src="./hinofunk.mp3" type="audio/mpeg">
+    </audio>
+</body>
+<script>
+    const audio = document.getElementById("hino");
+
+    const start = () => {
+        audio.play()
+    };
+
+    document.addEventListener("click", start, { once: true })
+</script>
+
+
+
+

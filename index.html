@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <style>
+        @font-face {
+            src: url('fonts/Xentype.woff') format('woff');
+            font-family: 'Xentype';
+            font-weight: normal;
+            font-style: normal;
+        }
+        @font-face {
+            font-family:'Jamboree';
+            src: url('fonts/Jamboree.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+        }
+        @font-face {
+            font-family:'Steelflight';
+            src: url('fonts/Steelflight.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            font-smooth: never;
+            -webkit-font-smoothing: none;
+            -moz-osx-font-smoothing: grayscale;
+            image-rendering: pixelated;
+        }
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            flex: 1;
+            align-content: flex-start;
+            width: auto;
+            background: white;
+            font-family: 'Steelflight';
+            font-size: round(3vw, 16px);
+        }
+        .header {
+        }
+        .banner {
+            width: round(2vw, 20px);
+            background-image: url('img/bannerbg.png');
+	    background-size: round(2vw, 20px) auto;
+        }
+        .logo {
+            flex-shrink: 0;
+            background: transparent;
+            text-align: left;
+            user-select: none;
+            font-family: 'Xentype';
+            font-size: round(20vw, 32px);
+        }
+        .next-game {
+            font-family: 'Jamboree';
+            font-size: round(up, 2vw, 16px);
+        }
+        .module {
+            background: white;
+            padding-left: 5px;
+        }
+        .module-width {
+            /*width: 615px; logo size is font size times something*/
+        }
+        .module-title {
+            font-family: 'Xentype';
+            font-size: round(13vw, 64px);
+        }
+        .module-text {
+            padding-left: 5px;
+            flex: 1;
+        }
+        .module-link {
+            padding-left: 5px;
+            flex: 1;
+	    text-decoration: underline 2px;
+        }
+        .module-link:hover {
+        }
+        .module-link:hover:before {
+          content: ">";
+        }
+        .module-link:hover:after {
+          content: "<";
+          display: relative;
+        }
+        .module-link:active {
+          color: white;
+          background-color: black;
+        }
+        .module-link:active:before {
+          content: ">";
+        }
+        .module-link:active:after {
+          content: "<";
+        }
+        .black {
+            color: black;
+            background-color: white;
+        }
+        .bg-black {
+            color: white;
+            background-color: black;
+        }
+        .coxa {
+            color: #00544d;
+            background-color: white;
+        }
+        .bg-coxa {
+            color: white;
+            background-color: #00544d;
+        }
+        .comment {
+          color: gray;
+          padding-left: 5px;
+        }
+        a {
+          color: inherit;
+          text-decoration: none;
+        }
+        * {
+              margin: 0;
+              padding: 0;
+              border: 0;
+        } 
+        .top {
+            display: flex;
+            height: 100%;
+            width: 100%;
+        }
+        .blink {
+            animation: 1s infinite blink;
+        }
+        @keyframes blink {
+            0%, 15% {
+                opacity: 0;
+            }
+            15.1%, 100% {
+                opacity: 1;
+            }
+        }
+        </style>
+    </head>
+    <body>
+        <div class="top">
+            <div class="banner" ></div>
+            <div class="content">
+                <div class="header module-width">
+                    <div class="logo module-width">
+                        <span class="black">COXADOI</span><span class="bg-coxa"><span style="color: gold">.</span>DO</span>
+                    </div>
+                    <div class="next-game">
+                        <span class="bg-black">PROXIMO JOGO</span>:
+                        <span class="blink">>athletico<</span>
+                    </div>
+                    <div class="next-game">
+                        <span class="bg-black">ULTIMO JOGO</span>:
+                        <span class="bg-coxa">CORITIBA</span> 1 X 2 MIRASSOL 
+                    </div>
+                    <!--<div class="comment">
+                      -- ''foco na copa do mundo kkkkkkkkkkkk''
+                    </div>-->
+                </div>
+                <div class="modules">
+                    <div class="module module-width">
+                        <div class="module-title">
+                            sobre
+                        </div>
+                        <div class="module-text">
+                            pagina para todos coxa doidos.
+                        </div>
+                    </div>
+                    <div class="module module-width">
+                        <div class="module-title">
+                            autor
+                        </div>
+                        <a href="/arte" class="module-link">portfolio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script>
+    </script>
+</html>
+
+
+
+
